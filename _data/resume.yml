@@ -33,25 +33,28 @@ contact:
   lattes: "8850800789761603"
 
 # Resumo ("Sobre"). Um parágrafo só, igual no site, nos PDFs e no LinkedIn.
+# Os anos contam do primeiro estágio (Filterfeed, mar/2020) e da entrada na
+# GMW (jul/2022). Em mar/2027 o "6" vira "7"; em jul/2027 o "4" vira "5"
+# (aqui, em `highlights` e, o 4, também em `lattes_summary*`).
 summary:
   - en: >-
-      Senior Data Scientist with 6+ years of experience in data and software
-      development, including 4+ years in consulting for major banks such as
-      Santander and Bradesco. Works across the full analytics lifecycle, from
-      data pipelines on Databricks to predictive modeling, decision automation,
-      and the application of LLMs, using SAS and Python. AI researcher since
-      2021 and master's student in Informatics at the University of Brasília
-      (UnB), with a focus on Artificial Intelligence and peer-reviewed work
-      published in a journal and in conference proceedings.
+      Senior Data Scientist with 6+ years of industry experience, including 4+
+      years consulting for major banks such as Santander and Bradesco. Works
+      across the full analytics lifecycle with SAS and Python, from data
+      pipelines on Databricks to predictive modeling, decision automation, and
+      LLM applications. AI researcher since 2021, with peer-reviewed papers
+      published in a scientific journal and in conference proceedings.
+      Master's student in Informatics at the University of Brasília (UnB),
+      with a focus on Artificial Intelligence.
     pt: >-
-      Cientista de Dados Sênior com mais de 6 anos de experiência em dados e
-      desenvolvimento de software, sendo mais de 4 em consultoria para grandes
-      bancos como Santander e Bradesco. Atua em todo o ciclo analítico, de
-      pipelines de dados em Databricks à modelagem preditiva, à automação de
-      decisões e à aplicação de LLMs, com SAS e Python. Pesquisador em
-      Inteligência Artificial desde 2021 e mestrando em Informática na
-      Universidade de Brasília (UnB), com foco em IA e trabalhos publicados em
-      periódico e em anais de congresso com revisão por pares.
+      Cientista de Dados Sênior com mais de 6 anos de experiência profissional,
+      sendo mais de 4 em consultoria para grandes bancos como Santander e
+      Bradesco. Atua em todo o ciclo analítico com SAS e Python, desde
+      pipelines de dados em Databricks até modelagem preditiva, automação de
+      decisões e aplicação de LLMs. Pesquisador em Inteligência Artificial desde
+      2021, com artigos revisados por pares publicados em revista científica e
+      em anais de congresso. Mestrando em Informática pela Universidade de
+      Brasília (UnB), com foco em Inteligência Artificial.
 
 # Destaques numéricos (faixa logo abaixo do topo nas propostas de layout em
 # propostas/). Só números que já estão no texto do currículo.
@@ -100,6 +103,9 @@ lattes_summary_en: >-
   worked for more than four years as a data scientist in consulting for major
   banks, with experience in data pipelines on Databricks, predictive modeling,
   decision automation, and the application of LLMs.
+
+# Palavras-chave do ORCID (em inglês, temas de pesquisa; não cargos).
+orcid_keywords: [Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Image Segmentation, Data Science]
 
 # Linha de pesquisa e palavras-chave do Lattes.
 lattes_research_line: Aprendizado profundo e visão computacional
