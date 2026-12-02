@@ -1,5 +1,4 @@
 # Rótulos de interface do site (não são conteúdo do currículo).
-# Também usados por scripts/propostas.py.
 description: { en: "Résumé of Antônio Rodrigues, Senior Data Scientist." }
 skip: { en: Skip to content, pt: Pular para o conteúdo }
 pdf: { en: Download résumé, pt: Baixar currículo }

@@ -59,8 +59,8 @@ summary:
       em anais de congresso. Mestrando em Informática pela Universidade de
       Brasília (UnB), com foco em Inteligência Artificial.
 
-# Destaques numéricos (faixa logo abaixo do topo nas propostas de layout em
-# propostas/). Só números que já estão no texto do currículo.
+# Destaques numéricos: faixa logo abaixo do topo, só no site. Só números que
+# já estão no texto do currículo.
 highlights:
   - value: "6+"
     label: { en: years in data and software development, pt: anos em dados e desenvolvimento }
