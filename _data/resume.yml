@@ -135,6 +135,8 @@ skills:
     items: [REST APIs, GraphQL, Power BI]
 
 # Habilidades comportamentais: aparecem como última linha das habilidades.
+# `site: false` deixa o item fora do site (o cartão do site comporta 4 sem
+# desequilibrar a grade); PDF, DOCX e LinkedIn mostram todos.
 soft_skills:
   group: { en: Soft Skills, pt: Soft Skills }
   items:
@@ -142,6 +144,8 @@ soft_skills:
     - { en: Leadership, pt: Liderança }
     - { en: Problem solving, pt: Solução de problemas }
     - { en: Teamwork, pt: Trabalho em equipe }
+    - { en: Critical thinking, pt: Pensamento crítico, site: false }
+    - { en: Creativity, pt: Criatividade, site: false }
 
 # -----------------------------------------------------------------------------
 experience:

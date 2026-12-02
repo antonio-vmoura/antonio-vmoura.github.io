@@ -1,9 +1,7 @@
 {%- comment -%}
-  Botão de e-mail. O endereço não aparece no HTML inteiro: fica dividido em
-  data-u e data-d e só é montado pelo assets/js/site.js quando a pessoa clica.
-  Parâmetro opcional: class (ex.: "btn-primary").
+  Botão de e-mail. Ao clicar, copia o endereço e mostra um aviso com ele.
+  O endereço não aparece inteiro no HTML: fica dividido em data-u e data-d e
+  só é montado pelo assets/js/site.js. Parâmetro opcional: class (ex.: "btn-primary").
 {%- endcomment -%}
 {%- assign email_parts = site.data.resume.contact.email | split: "@" -%}
-<span class="email-box">
-  <button type="button" class="btn {{ include.class }} js-email" data-u="{{ email_parts[0] }}" data-d="{{ email_parts[1] }}"><i class="fa-regular fa-envelope" aria-hidden="true"></i>{% include t.html v=site.data.ui.email %}</button>
-</span>
+<button type="button" class="btn {{ include.class }} js-email" data-u="{{ email_parts[0] }}" data-d="{{ email_parts[1] }}" aria-label="Copy email / Copiar e-mail"><i class="fa-regular fa-envelope" aria-hidden="true"></i><span class="email-label">{% include t.html v=site.data.ui.email %}</span></button>

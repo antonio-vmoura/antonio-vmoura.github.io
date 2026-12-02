@@ -10,7 +10,7 @@
     {%- endfor %}
     <div class="skill-group skill-soft">
       <h3>{% include t.html v=r.soft_skills.group %}</h3>
-      <ul class="chips">{% for item in r.soft_skills.items %}<li>{% include t.html v=item %}</li>{% endfor %}</ul>
+      <ul class="chips">{% for item in r.soft_skills.items %}{% if item.site == false %}{% continue %}{% endif %}<li>{% include t.html v=item %}</li>{% endfor %}</ul>
     </div>
   </div>
 </section>

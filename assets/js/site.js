@@ -17,14 +17,15 @@
     });
   }
 
-  // E-mail: o endereço só é montado e mostrado quando a pessoa clica.
+  // E-mail: ao clicar, copia o endereço e mostra um aviso com ele. O endereço
+  // aparece no aviso, então dá para copiar à mão se a cópia automática falhar.
   function label(en, pt) {
     return '<span class="lang-en" lang="en">' + en + '</span><span class="lang-pt" lang="pt">' + pt + "</span>";
   }
 
-  function copyText(value, done) {
+  function copyText(value, done, fail) {
     if (navigator.clipboard && window.isSecureContext) {
-      navigator.clipboard.writeText(value).then(done, function () {});
+      navigator.clipboard.writeText(value).then(done, fail);
       return;
     }
     var field = document.createElement("textarea");
@@ -34,35 +35,45 @@
     field.style.left = "-9999px";
     document.body.appendChild(field);
     field.select();
-    try { if (document.execCommand("copy")) { done(); } } catch (e) { /* sem cópia */ }
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
     document.body.removeChild(field);
+    if (ok) { done(); } else { fail(); }
+  }
+
+  var toast = document.createElement("div");
+  toast.className = "toast";
+  toast.setAttribute("role", "status");
+  toast.setAttribute("aria-live", "polite");
+  document.body.appendChild(toast);
+  var toastTimer = null;
+
+  function showToast(html, duration) {
+    toast.innerHTML = html;
+    toast.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove("is-visible"); }, duration);
   }
 
   document.querySelectorAll(".js-email").forEach(function (button) {
+    var original = button.querySelector(".email-label").innerHTML;
+    var resetTimer = null;
     button.addEventListener("click", function () {
       var address = button.getAttribute("data-u") + "@" + button.getAttribute("data-d");
-      var box = button.parentNode;
-
-      var link = document.createElement("a");
-      link.className = button.className.replace("js-email", "").trim() + " email-address";
-      link.href = "mailto:" + address;
-      link.innerHTML = '<i class="fa-regular fa-envelope" aria-hidden="true"></i>';
-      link.appendChild(document.createTextNode(address));
-
-      var copy = document.createElement("button");
-      copy.type = "button";
-      copy.className = "btn btn-copy";
-      copy.setAttribute("aria-label", "Copy email / Copiar e-mail");
-      copy.innerHTML = '<i class="fa-regular fa-copy" aria-hidden="true"></i>' + label("Copy", "Copiar");
-      copy.addEventListener("click", function () {
-        copyText(address, function () {
-          copy.innerHTML = '<i class="fa-solid fa-check" aria-hidden="true"></i>' + label("Copied", "Copiado");
-        });
+      var safe = address.replace(/[<>&"]/g, "");
+      copyText(address, function () {
+        button.querySelector(".email-label").innerHTML = label("Copied", "Copiado");
+        button.querySelector("i").className = "fa-solid fa-check";
+        clearTimeout(resetTimer);
+        resetTimer = setTimeout(function () {
+          button.querySelector(".email-label").innerHTML = original;
+          button.querySelector("i").className = "fa-regular fa-envelope";
+        }, 2500);
+        showToast('<i class="fa-solid fa-check" aria-hidden="true"></i><span>' +
+          label("Email copied", "E-mail copiado") + ' <strong>' + safe + "</strong></span>", 3500);
+      }, function () {
+        showToast('<i class="fa-regular fa-envelope" aria-hidden="true"></i><span><strong>' + safe + "</strong></span>", 8000);
       });
-
-      box.replaceChild(link, button);
-      box.appendChild(copy);
-      link.focus();
     });
   });
 
