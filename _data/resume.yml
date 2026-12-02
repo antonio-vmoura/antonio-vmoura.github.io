@@ -136,6 +136,10 @@ skills:
     items: [Databricks, Apache Spark, Hadoop, Data Lakes, Data pipelines]
   - group: { en: SAS, pt: SAS }
     items: [SAS Viya, SAS Intelligent Decisioning, SAS Visual Investigator, SAS Studio, SAS Visual Analytics]
+    # `pdf_items` (opcional): versão do grupo só para o PDF/DOCX, para o SAS
+    # ocupar 2 linhas e as colunas de Hard Skills ficarem com 6 linhas cada.
+    # O Visual Analytics continua no PDF, no bullet de "Em todos os projetos".
+    pdf_items: [SAS Viya, SAS Intelligent Decisioning, SAS Visual Investigator, SAS Studio]
   - group: { en: Cloud & DevOps, pt: Nuvem e DevOps }
     items: [Azure, AWS, Docker, Kubernetes]
   - group: { en: Databases, pt: Bancos de Dados }

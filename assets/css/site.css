@@ -141,7 +141,6 @@ main { counter-reset: section; }
 .skill-group h3 { margin-bottom: 12px; font-size: 15px; font-weight: 700; }
 .chips { display: flex; flex-wrap: wrap; gap: 7px; }
 .chips li { padding: 5px 10px; border-radius: 8px; background: var(--panel2); color: var(--soft); font-size: 13.5px; font-weight: 500; }
-.skill-soft .chips li { background: transparent; border: 1px solid var(--line); color: var(--muted); }
 
 /* Experiencia e pesquisa: cartoes com a empresa a esquerda */
 .timeline { display: grid; gap: 16px; }
