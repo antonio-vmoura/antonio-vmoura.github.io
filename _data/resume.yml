@@ -35,14 +35,16 @@ contact:
 # Resumo ("Sobre"). Um parágrafo só, igual no site, nos PDFs e no LinkedIn.
 # Os anos contam do primeiro estágio (Filterfeed, mar/2020) e da entrada na
 # GMW (jul/2022). Em mar/2027 o "6" vira "7"; em jul/2027 o "4" vira "5"
-# (aqui, em `highlights` e, o 4, também em `lattes_summary*`).
+# (aqui, em `highlights` e, o 4, também em `lattes_summary*`). No Santander
+# desde out/2024: "mais de 3 anos" em out/2027.
 summary:
   - en: >-
       Senior Data Scientist with 6+ years of industry experience, including 4+
       years consulting for major banks such as Santander and Bradesco. Works
       across the full analytics lifecycle with SAS and Python, from data
-      pipelines on Databricks to predictive modeling, decision automation, and
-      LLM applications. AI researcher since 2021, with peer-reviewed papers
+      pipelines on Databricks to predictive modeling and decision automation.
+      In recent projects, develops MCP servers, AI agents, and LLM assistants.
+      AI researcher since 2021, with peer-reviewed papers
       published in a scientific journal and in conference proceedings.
       Master's student in Informatics at the University of Brasília (UnB),
       with a focus on Artificial Intelligence.
@@ -50,8 +52,9 @@ summary:
       Cientista de Dados Sênior com mais de 6 anos de experiência profissional,
       sendo mais de 4 em consultoria para grandes bancos como Santander e
       Bradesco. Atua em todo o ciclo analítico com SAS e Python, desde
-      pipelines de dados em Databricks até modelagem preditiva, automação de
-      decisões e aplicação de LLMs. Pesquisador em Inteligência Artificial desde
+      pipelines de dados em Databricks até modelagem preditiva e automação de
+      decisões. Nos projetos mais recentes, desenvolve servidores MCP, agentes e
+      assistentes com LLMs. Pesquisador em Inteligência Artificial desde
       2021, com artigos revisados por pares publicados em revista científica e
       em anais de congresso. Mestrando em Informática pela Universidade de
       Brasília (UnB), com foco em Inteligência Artificial.
@@ -69,10 +72,10 @@ highlights:
     label: { en: AI research since, pt: início da pesquisa em IA }
 
 # Linha de palavras-chave que fecha o "Sobre" do LinkedIn (ajuda na busca).
-linkedin_keywords: [Python, SQL, SAS, Databricks, Machine Learning, LLMs, Predictive Modeling, Decision Automation, Computer Vision]
+linkedin_keywords: [Python, SQL, SAS, Databricks, Machine Learning, LLMs, Generative AI, AI Agents, MCP, Predictive Modeling, Decision Automation, Computer Vision]
 
 # As cinco competências fixadas no topo do LinkedIn, nesta ordem.
-linkedin_top_skills: [Python, SQL, SAS, Databricks, Machine Learning]
+linkedin_top_skills: [Python, SQL, SAS, Databricks, Large Language Models (LLM)]
 
 # Texto inicial do Currículo Lattes (só em português, terceira pessoa).
 # O Lattes é o registro acadêmico completo: aqui cabem bolsas e prêmios.
@@ -127,14 +130,14 @@ research_interests:
 skills:
   - group: { en: Languages, pt: Linguagens }
     items: [Python, SQL, SAS, R, Java, Ruby, C++, Node.js]
-  - group: { en: Machine Learning & AI, pt: Machine Learning e IA }
-    items: [Predictive modeling, Deep learning, Computer vision, LLMs, NLP]
+  - group: { en: AI & Machine Learning, pt: IA e Machine Learning }
+    items: [LLMs, AI agents, MCP, Claude, Predictive modeling, Deep learning, Computer vision, NLP]
   - group: { en: Data Platforms, pt: Plataformas de Dados }
     items: [Databricks, Apache Spark, Hadoop, Data Lakes, Data pipelines]
   - group: { en: SAS, pt: SAS }
-    items: [SAS Studio, SAS Decision Manager, SAS Visual Analytics]
+    items: [SAS Viya, SAS Intelligent Decisioning, SAS Visual Investigator, SAS Studio, SAS Visual Analytics]
   - group: { en: Cloud & DevOps, pt: Nuvem e DevOps }
-    items: [Azure, AWS, Docker, Docker Compose]
+    items: [Azure, AWS, Docker, Kubernetes]
   - group: { en: Databases, pt: Bancos de Dados }
     items: [PostgreSQL, MySQL, MongoDB, Cosmos DB]
   - group: { en: APIs & Visualization, pt: APIs e Visualização }
@@ -162,12 +165,20 @@ experience:
     end: present
     location: { en: "Brasília, Federal District, Brazil", pt: "Brasília, Distrito Federal, Brasil" }
     groups:
+      # Santander desde out/2024. Nomes internos (portal, chat, skill) ficam fora.
       - name: { en: "Santander · 2+ years", pt: "Santander · mais de 2 anos" }
         bullets:
-          - en: Led the implementation of LLMs for document interpretation and automated generation of decision rules, accelerating deliveries and easing the transition between tools.
-            pt: Liderei a implementação de LLMs para interpretação de documentos e geração automática de regras de decisão, acelerando entregas e facilitando a transição entre ferramentas.
-          - en: Structured decision flows and data pipelines with SAS, Python, and Databricks.
-            pt: Estruturei fluxos de decisão e pipelines de dados com SAS, Python e Databricks.
+          - en: Led the implementation of LLMs that generate decision rules from documents and conversations with business analysts, with structured outputs that call SAS APIs, accelerating deliveries and easing the transition between tools.
+            pt: Liderei a implementação de LLMs que geram regras de decisão a partir de documentos e de conversas com analistas de negócio, com respostas estruturadas que acionam as APIs do SAS, acelerando entregas e facilitando a transição entre ferramentas.
+          - en: Developed a chat in the internal rules portal where business analysts build rules by talking to an AI.
+            pt: Desenvolvi um chat no portal interno de regras em que analistas de negócio constroem regras conversando com uma IA.
+          # O MCP é para resolver problemas; criar regras ele consegue, mas não é o objetivo.
+          - en: Built an MCP server for the SAS Viya APIs that lets AI agents diagnose and fix issues in simulation and production environments, including repairing broken rules.
+            pt: Construí um servidor MCP para as APIs do SAS Viya que permite a agentes de IA diagnosticar e corrigir problemas nos ambientes de simulação e produção, inclusive ajustando regras quebradas.
+          - en: Developed an AI agent skill that analyzes the logs of risk services on Kubernetes and produces a complete status report for each service in production.
+            pt: Desenvolvi uma skill para agentes de IA que analisa os logs dos serviços de risco no Kubernetes e gera um relatório completo com o status de cada serviço em produção.
+          - en: Integrated the internal rules portal with the Databricks API to trigger the jobs that run SAS decisions in batch.
+            pt: Integrei o portal interno de regras à API do Databricks para acionar os jobs que executam as decisões do SAS em lote.
       - name: { en: "Bradesco · 1+ year", pt: "Bradesco · mais de 1 ano" }
         bullets:
           - en: Developed a predictive AI model that anticipates operational failures in ATMs to support maintenance planning.
@@ -280,6 +291,8 @@ certifications: []
 
 # -----------------------------------------------------------------------------
 # type: journal | conference | presentation
+# pdf: false tira o item só do PDF/DOCX de mercado (continua no site, no
+# LinkedIn, no Lattes e no CV acadêmico). Usado para o PDF caber em 2 páginas.
 # lattes: campos do formulário de "Trabalhos completos publicados em anais de
 # congressos" no Lattes (só usados em lattes/lattes.md).
 publications:
@@ -335,6 +348,7 @@ publications:
       keywords: [segmentação de imagens, aprendizado profundo, redes neurais convolucionais, lesões de pele]
   - type: presentation
     year: 2023
+    pdf: false
     authors: "Rodrigues, A. V. M.; Oliveira, R. B."
     title: A Comparison of Mask R-CNN and U-Net for Melanoma Attribute Segmentation
     venue:
@@ -343,6 +357,7 @@ publications:
     note: { en: Honorable Mention, pt: Menção Honrosa }
   - type: presentation
     year: 2022
+    pdf: false
     authors: "Rodrigues, A. V. M.; Oliveira, R. B."
     title: Uma U-net Melhorada para Segmentação de Câncer de Pele em Imagens Dermatoscópicas
     venue:
