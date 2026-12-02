@@ -1,0 +1,5 @@
+<section class="highlights reveal" aria-label="Highlights">
+  {%- for h in site.data.resume.highlights %}
+  <div class="hl"><strong>{{ h.value }}</strong><span>{% include t.html v=h.label %}</span></div>
+  {%- endfor %}
+</section>

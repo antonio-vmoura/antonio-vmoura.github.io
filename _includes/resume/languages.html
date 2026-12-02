@@ -1,0 +1,8 @@
+<section class="section reveal" id="languages">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=site.data.ui.sections.languages %}</h2></div>
+  <ul class="sec-body langs">
+    {%- for l in site.data.resume.languages %}
+    <li class="lang-item"><strong>{% include t.html v=l.name %}</strong><span>{% include t.html v=l.level %}</span></li>
+    {%- endfor %}
+  </ul>
+</section>

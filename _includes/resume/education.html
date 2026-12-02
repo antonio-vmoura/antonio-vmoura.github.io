@@ -1,0 +1,15 @@
+<section class="section reveal" id="education">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=site.data.ui.sections.education %}</h2></div>
+  <div class="sec-body edu">
+    {%- for e in site.data.resume.education %}
+    <article class="edu-item">
+      <p class="edu-date">{% include date.html d=e.start %} – {% include date.html d=e.end %}</p>
+      <h3>{% include t.html v=e.degree %}</h3>
+      <p class="edu-inst">{% include t.html v=e.institution %}</p>
+      {%- if e.details %}
+      <ul class="bullets">{% for d in e.details %}<li>{% include t.html v=d %}</li>{% endfor %}</ul>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>

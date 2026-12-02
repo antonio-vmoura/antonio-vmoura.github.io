@@ -1,0 +1,30 @@
+# Rótulos de interface do site (não são conteúdo do currículo).
+# Também usados por scripts/propostas.py.
+description: { en: "Résumé of Antônio Rodrigues, Senior Data Scientist." }
+skip: { en: Skip to content, pt: Pular para o conteúdo }
+pdf: { en: Download résumé, pt: Baixar currículo }
+email: { en: Email, pt: E-mail }
+view_paper: { en: View paper, pt: Ver artigo }
+view_credential: { en: View credential, pt: Ver credencial }
+sections:
+  skills: { en: Skills, pt: Habilidades }
+  experience: { en: Professional Experience, pt: Experiência Profissional }
+  research: { en: Research Experience, pt: Experiência em Pesquisa }
+  education: { en: Education, pt: Formação Acadêmica }
+  certifications: { en: Certifications, pt: Certificações }
+  publications: { en: Publications, pt: Publicações }
+  languages: { en: Languages, pt: Idiomas }
+nav:
+  - { id: about, label: { en: About, pt: Sobre } }
+  - { id: skills, label: { en: Skills, pt: Habilidades } }
+  - { id: experience, label: { en: Experience, pt: Experiência } }
+  - { id: research, label: { en: Research, pt: Pesquisa } }
+  - { id: education, label: { en: Education, pt: Formação } }
+  # `data`: o item só aparece no menu se essa lista do resume.yml tiver itens.
+  - { id: certifications, data: certifications, label: { en: Certifications, pt: Certificações } }
+  - { id: publications, label: { en: Publications, pt: Publicações } }
+  - { id: languages, label: { en: Languages, pt: Idiomas } }
+pub_types:
+  journal: { en: Journal, pt: Periódico }
+  conference: { en: Conference, pt: Congresso }
+  presentation: { en: Presentation, pt: Apresentação }

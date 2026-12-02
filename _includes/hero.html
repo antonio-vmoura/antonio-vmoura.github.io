@@ -1,0 +1,34 @@
+{%- assign r = site.data.resume -%}
+{%- assign ui = site.data.ui -%}
+{%- assign head_en = r.headline.en | split: " | " -%}
+{%- assign head_pt = r.headline.pt | split: " | " -%}
+{%- assign tools = head_en | last | split: " · " -%}
+{%- assign name_first = r.name | split: " " | first -%}
+{%- assign name_last = r.name | remove_first: name_first | strip -%}
+<header class="hero reveal" id="about">
+  <div class="hero-main">
+    <h1 class="hero-name"><span class="hero-name-first">{{ name_first }}</span> <span class="hero-name-last">{{ name_last }}</span></h1>
+    <p class="hero-role"><strong><span class="lang-en" lang="en">{{ head_en[0] }}</span><span class="lang-pt" lang="pt">{{ head_pt[0] }}</span></strong></p>
+    <ul class="hero-tools" aria-label="Main tools">
+      {%- for tool in tools %}<li>{{ tool }}</li>{% endfor %}
+    </ul>
+    {%- for paragraph in r.summary %}
+    <p class="hero-summary">{% include t.html v=paragraph %}</p>
+    {%- endfor %}
+    <div class="hero-actions">
+      {% include email-button.html class="btn-primary" %}
+      <a class="btn lang-en" target="_blank" rel="noopener" href="{{ site.resume_file_en | relative_url }}"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i>{{ ui.pdf.en }}</a>
+      <a class="btn lang-pt" target="_blank" rel="noopener" href="{{ site.resume_file_pt | relative_url }}"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i>{{ ui.pdf.pt }}</a>
+    </div>
+  </div>
+  <aside class="hero-aside">
+    <div class="photo"><img src="{{ site.about_profile_image | relative_url }}" alt="{{ r.name }}" width="600" height="600"></div>
+    <ul class="socials">
+      <li><a target="_blank" rel="noopener" href="https://www.linkedin.com/in/{{ r.contact.linkedin }}" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+      <li><a target="_blank" rel="noopener" href="https://github.com/{{ r.contact.github }}" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+      <li><a target="_blank" rel="noopener" href="https://orcid.org/{{ r.contact.orcid }}" aria-label="ORCID" title="ORCID"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a></li>
+      <li><a target="_blank" rel="noopener" href="http://lattes.cnpq.br/{{ r.contact.lattes }}" aria-label="Currículo Lattes" title="Currículo Lattes"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a></li>
+    </ul>
+    <p class="hero-location"><a target="_blank" rel="noopener" href="{{ r.contact.location_url }}"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>{% include t.html v=r.contact.location %}</a></p>
+  </aside>
+</header>

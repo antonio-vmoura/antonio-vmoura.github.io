@@ -1,11 +1,29 @@
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1e1e2a">
 
-  <title>{{ site.name }} | {{ site.title }}</title>
+  <title>{{ site.title }} | {{ site.tagline }}</title>
   {%- seo title=false -%}
 
-  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-  <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
+  <script>
+    // Define idioma e tema antes de a página ser desenhada (evita "piscar").
+    (function () {
+      var root = document.documentElement, lang = null;
+      try { lang = localStorage.getItem("lang"); } catch (e) {}
+      var q = new URLSearchParams(window.location.search);
+      if (q.get("lang") === "pt" || q.get("lang") === "en") { lang = q.get("lang"); }
+      if (!lang) { lang = (navigator.language || "en").toLowerCase().indexOf("pt") === 0 ? "pt" : "en"; }
+      root.setAttribute("data-lang", lang);
+      root.setAttribute("lang", lang === "pt" ? "pt-BR" : "en");
+      root.setAttribute("data-js", "");
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+  <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | relative_url }}">
 </head>

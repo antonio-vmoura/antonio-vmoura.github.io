@@ -1,0 +1,10 @@
+{%- comment -%} Uso: {% include date.html d="2022-07" %} ou d="present" {%- endcomment -%}
+{%- assign m_en = "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec" | split: "," -%}
+{%- assign m_pt = "Jan,Fev,Mar,Abr,Mai,Jun,Jul,Ago,Set,Out,Nov,Dez" | split: "," -%}
+{%- if include.d == "present" -%}
+<span class="lang-en" lang="en">Present</span><span class="lang-pt" lang="pt">Presente</span>
+{%- else -%}
+{%- assign d_parts = include.d | split: "-" -%}
+{%- assign d_idx = d_parts[1] | plus: 0 | minus: 1 -%}
+<span class="lang-en" lang="en">{{ m_en[d_idx] }} {{ d_parts[0] }}</span><span class="lang-pt" lang="pt">{{ m_pt[d_idx] }} {{ d_parts[0] }}</span>
+{%- endif -%}

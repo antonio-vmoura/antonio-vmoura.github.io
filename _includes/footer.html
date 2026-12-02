@@ -1,9 +1,12 @@
-<div class="container footer-container">
-  <p>
-    {{ site.name | escape }} -
-    <a href="mailto:{{ site.email }}" target="_blank">{{ site.email | escape }}</a>
-    {%- if site.footer_show_references -%}
-      &nbsp; {{ site.references_title | default: "" }}
-    {%- endif -%}
-  </p>
-</div>
+{%- assign r = site.data.resume -%}
+{%- assign ui = site.data.ui -%}
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div class="footer-actions">
+      {% include email-button.html %}
+      <a class="btn" target="_blank" rel="noopener" href="https://www.linkedin.com/in/{{ r.contact.linkedin }}"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>LinkedIn</a>
+      <a class="btn lang-en" target="_blank" rel="noopener" href="{{ site.resume_file_en | relative_url }}"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i>PDF</a>
+      <a class="btn lang-pt" target="_blank" rel="noopener" href="{{ site.resume_file_pt | relative_url }}"><i class="fa-solid fa-arrow-down" aria-hidden="true"></i>PDF</a>
+    </div>
+  </div>
+</footer>

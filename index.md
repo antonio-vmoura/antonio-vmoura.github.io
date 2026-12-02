@@ -1,4 +1,4 @@
 ---
-# To change the default theme layout see: https://jekyllrb.com/docs/themes/
 layout: default
+image: /assets/img/av_perfil_3.jpg
 ---

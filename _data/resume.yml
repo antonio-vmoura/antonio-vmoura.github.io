@@ -1,0 +1,392 @@
+# =============================================================================
+# FONTE ÚNICA DO CURRÍCULO
+# -----------------------------------------------------------------------------
+# Este arquivo alimenta: o site (Jekyll), os DOCX/PDF, e os textos de LinkedIn
+# e Lattes (via scripts/build.py). Edite SOMENTE aqui e rode o script.
+#
+# Regras:
+#   - Todo texto visível tem as chaves `en` e `pt`.
+#   - Sem HTML. Use texto simples.
+#   - Datas no formato AAAA-MM. `end: present` para o que está em andamento.
+#   - Nada privado aqui (este arquivo vai para o repositório público).
+#     Telefone e afins ficam em dados/privado.yml.
+# =============================================================================
+
+name: Antônio Rodrigues
+full_name: Antônio Vinicius de Moura Rodrigues   # usado no CV acadêmico e no Lattes
+
+headline:
+  en: Senior Data Scientist | Python · SQL · Databricks · SAS
+  pt: Cientista de Dados Sênior | Python · SQL · Databricks · SAS
+
+contact:
+  email: avmoura.r@gmail.com
+  location:
+    en: Brasília · Federal District, Brazil
+    pt: Brasília · Distrito Federal, Brasil
+  location_url: https://www.google.com/maps/place/Brasília+-+Federal+District,+Brazil
+  website: https://antonio-vmoura.github.io
+  github: antonio-vmoura
+  linkedin: antonio-vmoura
+  orcid: 0000-0002-0332-6642
+  scholar: Fy2lmPUAAAAJ   # guardado para referência; não aparece no cabeçalho do site
+  lattes: "8850800789761603"
+
+# Resumo ("Sobre"). Um parágrafo só, igual no site, nos PDFs e no LinkedIn.
+summary:
+  - en: >-
+      Senior Data Scientist with 6+ years of experience in data and software
+      development, including 4+ years in consulting for major banks such as
+      Santander and Bradesco. Works across the full analytics lifecycle, from
+      data pipelines on Databricks to predictive modeling, decision automation,
+      and the application of LLMs, using SAS and Python. AI researcher since
+      2021 and master's student in Informatics at the University of Brasília
+      (UnB), with a focus on Artificial Intelligence and peer-reviewed work
+      published in a journal and in conference proceedings.
+    pt: >-
+      Cientista de Dados Sênior com mais de 6 anos de experiência em dados e
+      desenvolvimento de software, sendo mais de 4 em consultoria para grandes
+      bancos como Santander e Bradesco. Atua em todo o ciclo analítico, de
+      pipelines de dados em Databricks à modelagem preditiva, à automação de
+      decisões e à aplicação de LLMs, com SAS e Python. Pesquisador em
+      Inteligência Artificial desde 2021 e mestrando em Informática na
+      Universidade de Brasília (UnB), com foco em IA e trabalhos publicados em
+      periódico e em anais de congresso com revisão por pares.
+
+# Destaques numéricos (faixa logo abaixo do topo nas propostas de layout em
+# propostas/). Só números que já estão no texto do currículo.
+highlights:
+  - value: "6+"
+    label: { en: years in data and software development, pt: anos em dados e desenvolvimento }
+  - value: "4+"
+    label: { en: years consulting for major banks, pt: anos em consultoria para grandes bancos }
+  - value: "6"
+    label: { en: major companies served, pt: grandes empresas atendidas }
+  - value: "2021"
+    label: { en: AI research since, pt: início da pesquisa em IA }
+
+# Linha de palavras-chave que fecha o "Sobre" do LinkedIn (ajuda na busca).
+linkedin_keywords: [Python, SQL, SAS, Databricks, Machine Learning, LLMs, Predictive Modeling, Decision Automation, Computer Vision]
+
+# As cinco competências fixadas no topo do LinkedIn, nesta ordem.
+linkedin_top_skills: [Python, SQL, SAS, Databricks, Machine Learning]
+
+# Texto inicial do Currículo Lattes (só em português, terceira pessoa).
+# O Lattes é o registro acadêmico completo: aqui cabem bolsas e prêmios.
+lattes_summary: >-
+  Mestrando em Informática pela Universidade de Brasília (UnB), com foco em
+  Inteligência Artificial, e bacharel em Ciência da Computação pela mesma
+  instituição. Atua em pesquisa em Inteligência Artificial desde 2021, com
+  trabalhos em aprendizado profundo e visão computacional, iniciados como
+  bolsista de iniciação científica do CNPq (2021–2023). Autor de artigo
+  publicado na Revista de Informática Teórica e Aplicada (RITA) e de trabalhos
+  completos nos anais do XIX e do XXI Workshop de Visão Computacional (WVC
+  2024 e WVC 2026), além de trabalho agraciado com Menção Honrosa no 29º
+  Congresso de Iniciação Científica da UnB. Atua há mais de quatro anos como cientista de dados em
+  consultoria para grandes bancos, com experiência em pipelines de dados em
+  Databricks, modelagem preditiva, automação de decisões e aplicação de LLMs.
+
+# Versão em inglês do texto inicial do Lattes (campo "Resumo em inglês").
+lattes_summary_en: >-
+  Master's student in Informatics at the University of Brasília (UnB), with a
+  focus on Artificial Intelligence, and holder of a bachelor's degree in
+  Computer Science from the same institution. Has worked on Artificial
+  Intelligence research since 2021, in deep learning and computer vision,
+  starting as a CNPq undergraduate research scholar (2021–2023). Author of an
+  article published in the Revista de Informática Teórica e Aplicada (RITA)
+  and of full papers in the proceedings of the XIX and XXI Workshop on
+  Computer Vision (WVC 2024 and WVC 2026), as well as work awarded an
+  Honorable Mention at the 29th Scientific Initiation Congress of UnB. Has
+  worked for more than four years as a data scientist in consulting for major
+  banks, with experience in data pipelines on Databricks, predictive modeling,
+  decision automation, and the application of LLMs.
+
+# Linha de pesquisa e palavras-chave do Lattes.
+lattes_research_line: Aprendizado profundo e visão computacional
+lattes_keywords: [inteligência artificial, aprendizado de máquina, aprendizado profundo, visão computacional, segmentação de imagens]
+
+# Interesses de pesquisa: aparecem só no CV acadêmico. Amplos de propósito,
+# para não prender o doutorado ao tema do mestrado. Ajustar quando os grupos
+# de doutorado estiverem escolhidos.
+research_interests:
+  en: >-
+    Artificial intelligence and machine learning, deep learning, computer
+    vision, and the rigorous evaluation and efficient deployment of AI models.
+  pt: >-
+    Inteligência artificial e aprendizado de máquina, aprendizado profundo,
+    visão computacional e avaliação rigorosa e implantação eficiente de modelos
+    de IA.
+
+# -----------------------------------------------------------------------------
+skills:
+  - group: { en: Languages, pt: Linguagens }
+    items: [Python, SQL, SAS, R, Java, Ruby, C++, Node.js]
+  - group: { en: Machine Learning & AI, pt: Machine Learning e IA }
+    items: [Predictive modeling, Deep learning, Computer vision, LLMs, NLP]
+  - group: { en: Data Platforms, pt: Plataformas de Dados }
+    items: [Databricks, Apache Spark, Hadoop, Data Lakes, Data pipelines]
+  - group: { en: SAS, pt: SAS }
+    items: [SAS Studio, SAS Decision Manager, SAS Visual Analytics]
+  - group: { en: Cloud & DevOps, pt: Nuvem e DevOps }
+    items: [Azure, AWS, Docker, Docker Compose]
+  - group: { en: Databases, pt: Bancos de Dados }
+    items: [PostgreSQL, MySQL, MongoDB, Cosmos DB]
+  - group: { en: APIs & Visualization, pt: APIs e Visualização }
+    items: [REST APIs, GraphQL, Power BI]
+
+# Habilidades comportamentais: aparecem como última linha das habilidades.
+soft_skills:
+  group: { en: Soft Skills, pt: Soft Skills }
+  items:
+    - { en: Communication, pt: Comunicação }
+    - { en: Leadership, pt: Liderança }
+    - { en: Problem solving, pt: Solução de problemas }
+    - { en: Teamwork, pt: Trabalho em equipe }
+
+# -----------------------------------------------------------------------------
+experience:
+  - company: GMW Consultoria
+    linkedin_company: GMW CONSULTORIA
+    role: { en: Senior Data Scientist, pt: Cientista de Dados Sênior }
+    start: 2022-07
+    end: present
+    location: { en: "Brasília, Federal District, Brazil", pt: "Brasília, Distrito Federal, Brasil" }
+    groups:
+      - name: { en: "Santander · 2+ years", pt: "Santander · mais de 2 anos" }
+        bullets:
+          - en: Led the implementation of LLMs for document interpretation and automated generation of decision rules, accelerating deliveries and easing the transition between tools.
+            pt: Liderei a implementação de LLMs para interpretação de documentos e geração automática de regras de decisão, acelerando entregas e facilitando a transição entre ferramentas.
+          - en: Structured decision flows and data pipelines with SAS, Python, and Databricks.
+            pt: Estruturei fluxos de decisão e pipelines de dados com SAS, Python e Databricks.
+      - name: { en: "Bradesco · 1+ year", pt: "Bradesco · mais de 1 ano" }
+        bullets:
+          - en: Developed a predictive AI model that anticipates operational failures in ATMs to support maintenance planning.
+            pt: Desenvolvi um modelo preditivo de IA que antecipa falhas operacionais em caixas eletrônicos para apoiar o planejamento de manutenção.
+          - en: Processed and analyzed massive volumes of logs in Data Lakes with Spark and Hadoop, extracting the behavioral patterns behind the model's predictions.
+            pt: Processei e analisei volumes massivos de logs em Data Lakes com Spark e Hadoop, extraindo os padrões de comportamento que embasam as previsões do modelo.
+      # O que foi feito em todos os projetos, inclusive nos dois bancos acima.
+      # O primeiro bullet nomeia os demais clientes (fato do currículo original).
+      - name: { en: "Across all projects", pt: "Em todos os projetos" }
+        bullets:
+          - en: Worked on analytics development projects for other major companies, including Ambev, Vivo, Oi, and Vale.
+            pt: Atuei também em projetos de desenvolvimento analítico para outras grandes empresas, como Ambev, Vivo, Oi e Vale.
+          - en: Designed SAS solutions for data analysis, predictive modeling, decision automation, and data visualization with SAS Studio, Decision Manager, and Visual Analytics.
+            pt: Projetei soluções SAS para análise de dados, modelagem preditiva, automação de decisões e visualização de informações com SAS Studio, Decision Manager e Visual Analytics.
+          - en: Built REST APIs in Python (Flask), task automations, and system integrations in Python, Java, and SQL, backed by PostgreSQL and deployed on Azure.
+            pt: Construí REST APIs em Python (Flask), automações de tarefas e integrações de sistemas em Python, Java e SQL, com PostgreSQL e implantação na Azure.
+          - en: Delivered training sessions to client teams on the analytical data lifecycle, covering collection, exploration, deployment, and orchestration.
+            pt: Ministrei treinamentos para equipes dos clientes sobre o ciclo de vida analítico de dados, abordando coleta, exploração, implantação e orquestração.
+
+  - company: 4 Hábitos
+    linkedin_company: 4 Hábitos Para Mudar o Mundo
+    role: { en: Back-end Developer Intern, pt: Estagiário de Desenvolvimento Back-end }
+    start: 2021-05
+    end: 2022-07
+    location: { en: "Brasília, Federal District, Brazil", pt: "Brasília, Distrito Federal, Brasil" }
+    groups:
+      - bullets:
+          - en: Developed deep learning models in Python and Azure for object classification in images.
+            pt: Desenvolvi modelos de aprendizado profundo em Python e Azure para classificação de objetos em imagens.
+          - en: Developed GraphQL APIs in Ruby and Node.js and administered NoSQL databases (MongoDB, Cosmos DB) on Azure and AWS.
+            pt: Desenvolvi APIs GraphQL em Ruby e Node.js e administrei bancos de dados NoSQL (MongoDB, Cosmos DB) na Azure e na AWS.
+          - en: Built interactive Power BI dashboards integrating multiple data sources, and automated data collection with web scraping in Python.
+            pt: Criei dashboards interativos no Power BI integrando múltiplas fontes de dados e automatizei a coleta de dados com web scraping em Python.
+
+  - company: Filterfeed
+    linkedin_company: Filterfeed
+    role: { en: Back-end Developer Intern, pt: Estagiário de Desenvolvimento Back-end }
+    start: 2020-03
+    end: 2021-05
+    location: { en: "Brasília, Federal District, Brazil", pt: "Brasília, Distrito Federal, Brasil" }
+    groups:
+      - bullets:
+          - en: Applied NLP techniques in Python (NLTK, spaCy) for sentiment analysis, information extraction, and text classification.
+            pt: Apliquei técnicas de PLN em Python (NLTK, spaCy) para análise de sentimentos, extração de informações e classificação de textos.
+          - en: Developed chatbots in Python and MySQL that use NLP to filter the information most relevant to users.
+            pt: Desenvolvi chatbots em Python e MySQL que usam PLN para filtrar as informações mais relevantes para os usuários.
+          - en: Built REST APIs in Python with Django on MySQL, and containerized environments with Docker and Docker Compose.
+            pt: Construí REST APIs em Python com Django sobre MySQL e ambientes em contêineres com Docker e Docker Compose.
+
+# -----------------------------------------------------------------------------
+education:
+  - institution: { en: University of Brasília (UnB), pt: Universidade de Brasília (UnB) }
+    # Nome oficial do curso + foco. Título da dissertação e orientadores entram
+    # depois da defesa, em `details` (aparece em tudo) ou `academic_details`.
+    degree:
+      en: "Master's degree in Informatics, focus on Artificial Intelligence"
+      pt: "Mestrado em Informática, com foco em Inteligência Artificial"
+    linkedin_degree: { en: "Master's degree", pt: "Mestrado" }
+    linkedin_field: { en: "Informatics (Artificial Intelligence)", pt: "Informática (Inteligência Artificial)" }
+    start: 2025-03
+    end: 2026-12
+  - institution: { en: University of Brasília (UnB), pt: Universidade de Brasília (UnB) }
+    degree: { en: Bachelor's degree in Computer Science, pt: Bacharelado em Ciência da Computação }
+    start: 2019-07
+    end: 2024-12
+    # academic_details: só no CV acadêmico e no Lattes. `details` aparece em tudo.
+    academic_details:
+      - en: Final project "Segmentation of Skin Lesions and their Attributes in Dermatoscopic Images Based on Convolutional Neural Networks", advised by Prof. Dr. Roberta Barbosa Oliveira.
+        pt: Trabalho de conclusão "Segmentation of Skin Lesions and their Attributes in Dermatoscopic Images Based on Convolutional Neural Networks", orientado pela Profa. Dra. Roberta Barbosa Oliveira.
+  - institution: { en: Technical School of Ceilândia (ETC), pt: Escola Técnica de Ceilândia (ETC) }
+    degree: { en: Technical degree in Informatics, pt: Técnico em Informática }
+    start: 2017-01
+    end: 2018-12
+
+# -----------------------------------------------------------------------------
+research:
+  # Uma entrada contínua, de 2021 até hoje, dividida em blocos como a GMW.
+  - title: { en: AI Researcher, pt: Pesquisador em Inteligência Artificial }
+    institution: { en: "University of Brasília (UnB)", pt: "Universidade de Brasília (UnB)" }
+    start: 2021-09
+    end: present
+    groups:
+      - name: { en: "Master's research · since 2025", pt: "Pesquisa de mestrado · desde 2025" }
+        bullets:
+          - en: Conducting master's research in Artificial Intelligence at UnB's Graduate Program in Informatics (PPGI), focused on deep learning and computer vision.
+            pt: Desenvolvo pesquisa de mestrado em Inteligência Artificial no Programa de Pós-Graduação em Informática (PPGI) da UnB, com foco em aprendizado profundo e visão computacional.
+      - name: { en: "Undergraduate final project · 2024", pt: "Trabalho de conclusão de curso · 2024" }
+        bullets:
+          - en: Developed convolutional neural network models to segment skin lesions and their attributes in dermoscopic images, with results published in the journal RITA and in the proceedings of WVC 2024.
+            pt: Desenvolvi modelos de redes neurais convolucionais para segmentar lesões de pele e seus atributos em imagens dermatoscópicas, com resultados publicados na revista RITA e nos anais do WVC 2024.
+      - name: { en: "Scientific initiation · 2021–2023", pt: "Iniciação científica · 2021–2023" }
+        bullets:
+          - en: Compared Mask R-CNN and U-Net for segmenting five melanoma attributes in dermoscopic images (ISIC 2018). Mask R-CNN reached a mean Dice of 51.04 against 43.89 for U-Net, and the work received an Honorable Mention.
+            pt: Comparei Mask R-CNN e U-Net na segmentação de cinco atributos de melanoma em imagens dermatoscópicas (ISIC 2018). O Mask R-CNN alcançou Dice médio de 51,04 contra 43,89 da U-Net, e o trabalho recebeu Menção Honrosa.
+          - en: Proposed an improved U-Net for skin lesion segmentation with over 16 million fewer trainable parameters and 40.5% shorter training time, while improving Dice and Jaccard scores.
+            pt: Propus uma U-Net melhorada para segmentação de lesões de pele, com mais de 16 milhões de parâmetros treináveis a menos e tempo de treinamento 40,5% menor, com ganho nas métricas Dice e Jaccard.
+
+# -----------------------------------------------------------------------------
+# Certificações. Enquanto a lista estiver vazia, a seção e o item do menu não
+# aparecem no site, no PDF nem no LinkedIn. Para incluir uma, siga o modelo:
+#
+# certifications:
+#   - name: { en: Databricks Certified Data Engineer Associate, pt: Databricks Certified Data Engineer Associate }
+#     issuer: Databricks
+#     date: 2026-12            # mês da emissão (AAAA-MM)
+#     expires: 2028-12         # opcional
+#     url: https://...         # opcional: link da credencial
+#     credential_id: ABC123    # opcional
+certifications: []
+
+# -----------------------------------------------------------------------------
+# type: journal | conference | presentation
+# lattes: campos do formulário de "Trabalhos completos publicados em anais de
+# congressos" no Lattes (só usados em lattes/lattes.md).
+publications:
+  - type: conference
+    year: 2026
+    authors: "Rodrigues, A. V. M.; Oliveira, R. B.; Vidal, F. B."
+    title: "YOLO26-seg for Skin Lesion Segmentation: Resolving the Precision-Efficiency Trade-off"
+    venue:
+      en: "XXI Workshop on Computer Vision (WVC 2026), Campinas, SP, Brazil"
+      pt: "XXI Workshop de Visão Computacional (WVC 2026), Campinas, SP"
+    lattes:
+      language: Inglês
+      event: XXI Workshop de Visão Computacional (WVC 2026)
+      city: Campinas
+      classification: Nacional
+      proceedings: Anais do XXI Workshop de Visão Computacional
+      publisher: Sociedade Brasileira de Computação (SBC)
+      publisher_city: Porto Alegre
+      issn: "2526-5997"
+      pending: páginas e DOI, quando os anais saírem na SBC OpenLib
+      keywords: [segmentação de imagens, aprendizado profundo, YOLO, lesões de pele, eficiência computacional]
+  - type: journal
+    year: 2025
+    authors: "Rodrigues, A. V. M.; Oliveira, R. B."
+    title: Segmentation of Skin Lesions and their Attributes in Dermatoscopic Images Based on Convolutional Neural Networks
+    venue:
+      en: "Revista de Informática Teórica e Aplicada (RITA), vol. 32, no. 1"
+      pt: "Revista de Informática Teórica e Aplicada (RITA), v. 32, n. 1"
+    doi: 10.22456/2175-2745.143546
+    url: https://doi.org/10.22456/2175-2745.143546
+    note: { en: Also presented at the XIX Workshop on Computer Vision (WVC 2024), pt: Também apresentado no XIX Workshop de Visão Computacional (WVC 2024) }
+  # Mesmo artigo da RITA, nos anais do WVC 2024. Fica só no CV acadêmico e no
+  # Lattes (são registros distintos); no site, no PDF e no LinkedIn aparece só
+  # a versão da RITA, com a nota acima.
+  - type: conference
+    year: 2024
+    academic_only: true
+    authors: "Rodrigues, A. V. M.; Oliveira, R. B."
+    title: Segmentation of Skin Lesions and their Attributes in Dermatoscopic Images Based on Convolutional Neural Networks
+    venue:
+      en: "Proceedings of the 19th Workshop on Computer Vision (WVC 2024), Rio Paranaíba, MG, Brazil. SBC"
+      pt: "Anais do XIX Workshop de Visão Computacional (WVC 2024), Rio Paranaíba, MG. SBC"
+    url: https://sol.sbc.org.br/index.php/wvc/article/view/34024
+    lattes:
+      language: Inglês
+      event: XIX Workshop de Visão Computacional (WVC 2024)
+      city: Rio Paranaíba
+      classification: Nacional
+      proceedings: Anais do XIX Workshop de Visão Computacional
+      publisher: Sociedade Brasileira de Computação (SBC)
+      publisher_city: Porto Alegre
+      issn: "2526-5997"
+      keywords: [segmentação de imagens, aprendizado profundo, redes neurais convolucionais, lesões de pele]
+  - type: presentation
+    year: 2023
+    authors: "Rodrigues, A. V. M.; Oliveira, R. B."
+    title: A Comparison of Mask R-CNN and U-Net for Melanoma Attribute Segmentation
+    venue:
+      en: "29th Scientific Initiation Congress of UnB and 20th Scientific Initiation Congress of the Federal District"
+      pt: "29º Congresso de Iniciação Científica da UnB e 20º Congresso de Iniciação Científica do DF"
+    note: { en: Honorable Mention, pt: Menção Honrosa }
+  - type: presentation
+    year: 2022
+    authors: "Rodrigues, A. V. M.; Oliveira, R. B."
+    title: Uma U-net Melhorada para Segmentação de Câncer de Pele em Imagens Dermatoscópicas
+    venue:
+      en: "28th Scientific Initiation Congress of UnB and 19th Scientific Initiation Congress of the Federal District"
+      pt: "28º Congresso de Iniciação Científica da UnB e 19º Congresso de Iniciação Científica do DF"
+
+# -----------------------------------------------------------------------------
+# Prêmios e bolsas: aparecem só no CV acadêmico e no Lattes.
+# No site, no currículo de mercado e no LinkedIn, a menção honrosa aparece junto
+# da publicação premiada.
+awards:
+  - year: "2023"
+    title: { en: Honorable Mention, pt: Menção Honrosa }
+    issuer:
+      en: "29th Scientific Initiation Congress of UnB and 20th Scientific Initiation Congress of the Federal District"
+      pt: "29º Congresso de Iniciação Científica da UnB e 20º Congresso de Iniciação Científica do DF"
+  - year: "2021–2023"
+    scholarship: true   # bolsa: não entra na lista de prêmios do Lattes
+    title: { en: Undergraduate Research Scholarship (two consecutive awards), pt: Bolsa de Iniciação Científica (duas concessões consecutivas) }
+    issuer:
+      en: "CNPq, National Council for Scientific and Technological Development"
+      pt: "CNPq, Conselho Nacional de Desenvolvimento Científico e Tecnológico"
+
+# Participação em eventos novos, para o Lattes. Os eventos que já estão no
+# Lattes (WVC 2024 e congressos de iniciação científica) não precisam estar aqui.
+events:
+  - year: 2026
+    type: Outra
+    name: XXI Workshop de Visão Computacional (WVC 2026)
+    city: Campinas, SP
+    dates: 16 a 18 de novembro de 2026
+    participation_type: Pôster / Painel
+    participation_form: Participante
+    home_page: https://www.ime.unicamp.br/~wvc
+    title: "YOLO26-seg for Skin Lesion Segmentation: Resolving the Precision-Efficiency Trade-off"
+
+# Ensino: aparece no CV acadêmico e no texto do Lattes.
+teaching:
+  - year: "2022–"
+    title: { en: Corporate trainer, analytical data lifecycle, pt: "Instrutor de treinamentos corporativos, ciclo de vida analítico de dados" }
+    institution: { en: GMW Consultoria, pt: GMW Consultoria }
+  - year: "2021"
+    title: { en: "Teaching Assistant, Logic Circuits Laboratory (30 h)", pt: "Monitor, Laboratório de Circuitos Lógicos (30 h)" }
+    institution: { en: University of Brasília (UnB), pt: Universidade de Brasília (UnB) }
+
+# -----------------------------------------------------------------------------
+# linkedin: nível exato a selecionar no LinkedIn.
+languages:
+  - name: { en: Portuguese, pt: Português }
+    level: { en: Native, pt: Nativo }
+    linkedin: Native or bilingual proficiency
+  - name: { en: English, pt: Inglês }
+    level: { en: Professional working proficiency, pt: Proficiência profissional }
+    linkedin: Professional working proficiency
+  - name: { en: Spanish, pt: Espanhol }
+    level: { en: Intermediate, pt: Intermediário }
+    linkedin: Limited working proficiency

@@ -1,0 +1,10 @@
+<section class="section reveal" id="research">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=site.data.ui.sections.research %}</h2></div>
+  <div class="sec-body timeline">
+    {%- for item in site.data.resume.research %}
+    {%- capture item_title %}{% include t.html v=item.title %}{% endcapture -%}
+    {%- capture item_sub %}{% include t.html v=item.institution %}{% endcapture -%}
+    {% include resume/entry.html title=item_title sub=item_sub start=item.start end=item.end groups=item.groups %}
+    {%- endfor %}
+  </div>
+</section>

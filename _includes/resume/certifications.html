@@ -1,0 +1,18 @@
+{%- assign certs = site.data.resume.certifications -%}
+{%- if certs and certs.size > 0 -%}
+<section class="section reveal" id="certifications">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=site.data.ui.sections.certifications %}</h2></div>
+  <div class="sec-body edu">
+    {%- for c in certs %}
+    <article class="edu-item">
+      <p class="edu-date">{% include date.html d=c.date %}{% if c.expires %} – {% include date.html d=c.expires %}{% endif %}</p>
+      <h3>{% include t.html v=c.name %}</h3>
+      <p class="edu-inst">{{ c.issuer | escape }}</p>
+      {%- if c.url %}
+      <a class="pub-link" target="_blank" rel="noopener" href="{{ c.url }}">{% include t.html v=site.data.ui.view_credential %}<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+      {%- endif %}
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif -%}

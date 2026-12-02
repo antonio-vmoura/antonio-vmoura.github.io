@@ -1,0 +1,10 @@
+<section class="section reveal" id="experience">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=site.data.ui.sections.experience %}</h2></div>
+  <div class="sec-body timeline">
+    {%- for job in site.data.resume.experience %}
+    {%- capture job_title %}{{ job.company | escape }}{% endcapture -%}
+    {%- capture job_sub %}{% include t.html v=job.role %}{% endcapture -%}
+    {% include resume/entry.html title=job_title sub=job_sub start=job.start end=job.end groups=job.groups %}
+    {%- endfor %}
+  </div>
+</section>

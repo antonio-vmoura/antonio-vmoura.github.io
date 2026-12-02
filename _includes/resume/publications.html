@@ -1,0 +1,23 @@
+{%- assign ui = site.data.ui -%}
+<section class="section reveal" id="publications">
+  <div class="sec-head"><span class="sec-num"></span><h2>{% include t.html v=ui.sections.publications %}</h2></div>
+  <ol class="sec-body pubs">
+    {%- for p in site.data.resume.publications %}
+    {%- if p.academic_only %}{% continue %}{% endif %}
+    {%- assign pub_type = ui.pub_types[p.type] %}
+    <li class="pub">
+      <div class="pub-side">
+        <span class="pub-year">{{ p.year }}</span>
+        <span class="pub-type">{% include t.html v=pub_type %}</span>
+      </div>
+      <div class="pub-main">
+        <h3 class="pub-title">{{ p.title | escape }}</h3>
+        <p class="pub-meta">{{ p.authors | escape }} {% include t.html v=p.venue %}.{% if p.note %} <span class="pub-note">{% include t.html v=p.note %}.</span>{% endif %}</p>
+        {%- if p.url %}
+        <a class="pub-link" target="_blank" rel="noopener" href="{{ p.url }}">{% include t.html v=ui.view_paper %}<i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+        {%- endif %}
+      </div>
+    </li>
+    {%- endfor %}
+  </ol>
+</section>

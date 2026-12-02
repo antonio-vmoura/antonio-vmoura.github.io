@@ -1,0 +1,13 @@
+<nav class="topbar" aria-label="Sections">
+  <div class="wrap nav-inner">
+    <ul class="nav-links">
+      {%- for s in site.data.ui.nav %}
+      {%- if s.data %}{% assign nav_items = site.data.resume[s.data] %}{% if nav_items == nil or nav_items.size == 0 %}{% continue %}{% endif %}{% endif %}
+      <li><a href="#{{ s.id }}">{% include t.html v=s.label %}</a></li>
+      {%- endfor %}
+    </ul>
+    <div class="nav-tools">
+      <button type="button" class="tool" id="langButton" aria-label="Switch language / Trocar idioma"><span class="lang-pt" lang="en">EN</span><span class="lang-en" lang="pt">PT</span></button>
+    </div>
+  </div>
+</nav>

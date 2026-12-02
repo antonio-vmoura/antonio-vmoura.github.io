@@ -1,0 +1,34 @@
+{%- comment -%}
+  Um bloco de experiência ou de pesquisa.
+  Parâmetros: title e sub (HTML pronto), start, end, groups.
+{%- endcomment -%}
+{%- assign e_title = include.title -%}
+{%- assign e_sub = include.sub -%}
+{%- assign e_start = include.start -%}
+{%- assign e_end = include.end -%}
+{%- assign e_groups = include.groups -%}
+<article class="job{% if e_end == 'present' %} is-current{% endif %}">
+  <header class="job-meta">
+    <h3 class="job-title">{{ e_title }}</h3>
+    <p class="job-sub">{{ e_sub }}</p>
+    <p class="job-date"><span class="dot" aria-hidden="true"></span>{% include date.html d=e_start %} – {% include date.html d=e_end %}</p>
+  </header>
+  <div class="job-body">
+    {%- for g in e_groups %}
+    <div class="client">
+      {%- if g.name %}
+      {%- assign client_en = g.name.en | split: " · " | first -%}
+      {%- assign client_pt = g.name.pt | split: " · " | first -%}
+      {%- assign extra_en = g.name.en | remove_first: client_en | remove_first: " · " -%}
+      {%- assign extra_pt = g.name.pt | remove_first: client_pt | remove_first: " · " %}
+      <p class="client-head"><span class="client-name"><span class="lang-en" lang="en">{{ client_en | escape }}</span><span class="lang-pt" lang="pt">{{ client_pt | escape }}</span></span>{% if extra_en != "" %}<span class="client-extra"><span class="lang-en" lang="en">{{ extra_en | escape }}</span><span class="lang-pt" lang="pt">{{ extra_pt | escape }}</span></span>{% endif %}</p>
+      {%- endif %}
+      <ul class="bullets">
+        {%- for b in g.bullets %}
+        <li>{% include t.html v=b %}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endfor %}
+  </div>
+</article>

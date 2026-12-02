@@ -54,3 +54,14 @@ Follow these steps to clone and run the project locally:
    ```bash
    http://localhost:4000
     ```
+
+## Editing the content
+
+All résumé content lives in a single file: `_data/resume.yml`. Every visible text has an `en` and a `pt` version, with no HTML. Interface labels (menu, section titles, buttons) live in `_data/ui.yml`.
+
+- `_config.yml` holds only site settings (SEO title and description, theme, PDF paths).
+- `_layouts/default.html` puts the page together; each part is in `_includes/` (`hero.html`, `highlights.html`, `nav.html`, `footer.html`) and `_includes/resume/` (one file per section, plus `entry.html` for experience and research blocks).
+- `assets/css/site.css` is the whole stylesheet: plain CSS, no Sass. Colors are CSS variables at the top, one block per theme.
+- `assets/js/site.js` handles the language and theme buttons, the active menu item and the scroll animation.
+
+The language is chosen from the visitor's browser and can be forced with `?lang=pt` or `?lang=en`. The theme can be forced with `?theme=dark` or `?theme=light`.
