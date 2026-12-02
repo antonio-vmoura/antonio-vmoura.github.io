@@ -74,8 +74,9 @@ highlights:
 # Linha de palavras-chave que fecha o "Sobre" do LinkedIn (ajuda na busca).
 linkedin_keywords: [Python, SQL, SAS, Databricks, Machine Learning, LLMs, Generative AI, AI Agents, MCP, Predictive Modeling, Decision Automation, Computer Vision]
 
-# As cinco competências fixadas no topo do LinkedIn, nesta ordem.
-linkedin_top_skills: [Python, SQL, SAS, Databricks, Large Language Models (LLM)]
+# As cinco competências principais do LinkedIn (campo "Skills" na edição do
+# "Sobre"), nesta ordem: as quatro ferramentas do título e o foco em IA.
+linkedin_top_skills: [Python, SQL, Databricks, SAS, Large Language Models (LLM)]
 
 # Texto inicial do Currículo Lattes (só em português, terceira pessoa).
 # O Lattes é o registro acadêmico completo: aqui cabem bolsas e prêmios.
@@ -246,6 +247,8 @@ education:
     end: 2026-12
   - institution: { en: University of Brasília (UnB), pt: Universidade de Brasília (UnB) }
     degree: { en: Bachelor's degree in Computer Science, pt: Bacharelado em Ciência da Computação }
+    linkedin_degree: { en: "Bachelor's degree", pt: "Bacharelado" }
+    linkedin_field: { en: "Computer Science", pt: "Ciência da Computação" }
     start: 2019-07
     end: 2024-12
     # academic_details: só no CV acadêmico e no Lattes. `details` aparece em tudo.
@@ -254,13 +257,15 @@ education:
         pt: Trabalho de conclusão "Segmentation of Skin Lesions and their Attributes in Dermatoscopic Images Based on Convolutional Neural Networks", orientado pela Profa. Dra. Roberta Barbosa Oliveira.
   - institution: { en: Technical School of Ceilândia (ETC), pt: Escola Técnica de Ceilândia (ETC) }
     degree: { en: Technical degree in Informatics, pt: Técnico em Informática }
+    linkedin_degree: { en: "Technical degree", pt: "Técnico" }
+    linkedin_field: { en: "Informatics", pt: "Informática" }
     start: 2017-01
     end: 2018-12
 
 # -----------------------------------------------------------------------------
 research:
   # Uma entrada contínua, de 2021 até hoje, dividida em blocos como a GMW.
-  - title: { en: AI Researcher, pt: Pesquisador em Inteligência Artificial }
+  - title: { en: Artificial Intelligence Researcher, pt: Pesquisador em Inteligência Artificial }
     institution: { en: "University of Brasília (UnB)", pt: "Universidade de Brasília (UnB)" }
     start: 2021-09
     end: present
