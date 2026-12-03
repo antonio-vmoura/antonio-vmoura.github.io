@@ -309,6 +309,8 @@ publications:
     year: 2026
     authors: "Rodrigues, A. V. M.; Oliveira, R. B.; Vidal, F. B."
     title: "YOLO26-seg for Skin Lesion Segmentation: Resolving the Precision-Efficiency Trade-off"
+    # Fica fora do ORCID e do Google Scholar até os anais saírem (decisão do dono).
+    pending_proceedings: true
     venue:
       en: "XXI Workshop on Computer Vision (WVC 2026), Campinas, SP, Brazil"
       pt: "XXI Workshop de Visão Computacional (WVC 2026), Campinas, SP"
